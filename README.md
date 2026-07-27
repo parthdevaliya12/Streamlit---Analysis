@@ -44,7 +44,7 @@ To run this project locally on your machine, follow these steps:
 Once the dependencies are installed, you can start the Streamlit server:
 
 ```bash
-streamlit run app.py
+py -m streamlit run app.py
 ```
 
 The application will open automatically in your default web browser at `http://localhost:8501`.
